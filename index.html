@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+ <title>meu-portfolio</title>
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="particles-js"></div>
+    <header>
+    <h1>Thierry Santos</h1>
+    <p><span id="typing"></span><span class="cursor">|</span></p>
+
+    </header>
+    <section class="sobre">
+        <h2>👨‍💻 Sobre Mim</h2>
+        <p>Estou aprendendo HTML, CSS e criando meus próprios projetos.</p>
+    </section>
+    <section class="projetos">
+        <h2>🚀 Meus Projetos</h2>
+        <div class="card">
+            <h3>🛒 Loja Online</h3>
+            <p>Projeto de catálogo online com HTML e CSS.</p>
+        </div>
+    </section>
+    <footer>
+        <p>contato: xzabs99@gmail.com</p>
+    </footer>
+    <script>
+  const texto = "Desenvolvedor Front-End | HTML • CSS • Em evolução 🚀";
+  let i = 0;
+
+  function digitar() {
+    if (i < texto.length) {
+      document.getElementById("typing").innerHTML += texto.charAt(i);
+      i++;
+      setTimeout(digitar, 50);
+    }
+  }
+
+  digitar();
+</script>
+
+<!-- Biblioteca de Partículas -->
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+<script>
+particlesJS("particles-js", {
+  particles: {
+    number: { value: 80 },
+    color: { value: "#00ff88" },
+    shape: { type: "circle" },
+    opacity: { value: 0.5 },
+    size: { value: 3 },
+    move: { enable: true, speed: 2 }
+  }
+});
+
+</script>
+
+</body>
+</html>
